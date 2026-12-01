@@ -1,0 +1,11 @@
+node_modules/
+backend/database.sqlite
+backend/database.sqlite-wal
+backend/database.sqlite-shm
+frontend/dist/
+.env
+.env.local
+.DS_Store
+FILES_FOR_REPORT
+backend/backups/
+de

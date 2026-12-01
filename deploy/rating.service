@@ -1,0 +1,30 @@
+# /etc/systemd/system/rating.service
+# Держит сервер запущенным: стартует при загрузке, перезапускает при падении.
+
+[Unit]
+Description=Рейтинг предметов (Express + SQLite)
+After=network.target
+
+[Service]
+Type=simple
+User=rating
+Group=rating
+WorkingDirectory=/opt/rating/backend
+# Остальные настройки — в /opt/rating/backend/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=3
+
+# База лежит в /var/lib/rating (systemd создаст папку с владельцем rating).
+StateDirectory=rating
+
+# Ограничения: процесс не может менять систему и писать куда-либо, кроме своей папки.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/rating
+
+[Install]
+WantedBy=multi-user.target

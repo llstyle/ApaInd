@@ -1,0 +1,23 @@
+{
+  "name": "courses-elo-frontend",
+  "version": "1.0.0",
+  "description": "Фронтенд: сравнение предметов по рейтингу Эло (курсовой проект)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.4",
+    "vue": "^3.5.0",
+    "vue-chartjs": "^5.3.1",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "tailwindcss": "^4.3.5",
+    "vite": "^5.4.8"
+  }
+}

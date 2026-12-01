@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f0f3fa;
+  --color-line: #e2e6ef;
+  --color-text: #1a1d2e;
+  --color-dim: #686d85;
+  --color-accent: #4f5bd5;
+  --color-good: #16a34a;
+  --color-warn: #d97706;
+  --color-bad: #dc2626;
+
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --animate-winner-pop: winner-pop 0.45s var(--ease-spring);
+  --animate-check-pop: check-pop 0.4s var(--ease-spring) both;
+  --animate-live-pulse: live-pulse 1.6s ease-out infinite;
+  --animate-row-flash: row-flash 1.2s ease-out;
+  --animate-fade-late: fade-late 2.5s ease-out forwards;
+  /* Длительность — инлайн-стилем animation-duration. */
+  --animate-fill-x: fill-x linear forwards;
+
+  /* Tailwind v4 задаёт масштаб свойством scale, поэтому анимации тоже
+     меняют scale, а не transform — иначе значения перемножились бы. */
+  @keyframes winner-pop {
+    0% { scale: 1; }
+    45% { scale: 1.08; }
+    100% { scale: 1.04; }
+  }
+  @keyframes check-pop {
+    from { opacity: 0; scale: 0; rotate: -45deg; }
+    to { opacity: 1; scale: 1; rotate: 0deg; }
+  }
+  @keyframes live-pulse {
+    0% { box-shadow: 0 0 0 0 rgb(22 163 74 / 0.5); }
+    100% { box-shadow: 0 0 0 8px rgb(22 163 74 / 0); }
+  }
+  @keyframes row-flash {
+    from { background-color: rgb(79 91 213 / 0.14); }
+    to { background-color: transparent; }
+  }
+  @keyframes fade-late {
+    0%, 60% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes fill-x {
+    from { scale: 0 1; }
+    to { scale: 1 1; }
+  }
+}

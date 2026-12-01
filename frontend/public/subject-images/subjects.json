@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Линейная алгебра и аналитическая геометрия",
+    "semester": 1,
+    "image": "linear-algebra.svg"
+  },
+  {
+    "name": "Математический анализ 1",
+    "semester": 1,
+    "image": "calculus-1.svg"
+  },
+  {
+    "name": "Основы программирования",
+    "semester": 1,
+    "image": "programming-basics.svg"
+  },
+  {
+    "name": "Техники программирования",
+    "semester": 1,
+    "image": "programming-techniques.svg"
+  },
+  {
+    "name": "Этика и безопасность жизнедеятельности",
+    "semester": 1,
+    "image": "safety-ethics.svg"
+  },
+  {
+    "name": "Иностранный язык, часть 1",
+    "semester": 1,
+    "image": "language-1.svg"
+  },
+  {
+    "name": "Математический анализ 2",
+    "semester": 2,
+    "image": "calculus-2.svg"
+  },
+  {
+    "name": "Структуры данных и алгоритмы",
+    "semester": 2,
+    "image": "data-structures.svg"
+  },
+  {
+    "name": "Дискретная математика, теория вероятностей и статистика",
+    "semester": 2,
+    "image": "discrete-math.svg"
+  },
+  {
+    "name": "Компьютерные сети",
+    "semester": 2,
+    "image": "computer-networks.svg"
+  },
+  {
+    "name": "Иностранный язык, часть 2",
+    "semester": 2,
+    "image": "language-2.svg"
+  },
+  {
+    "name": "Специальный курс высшей математики",
+    "semester": 3,
+    "image": "special-math.svg"
+  },
+  {
+    "name": "Анализ и проектирование алгоритмов",
+    "semester": 3,
+    "image": "algorithm-analysis.svg"
+  },
+  {
+    "name": "Объектно-ориентированное программирование",
+    "semester": 3,
+    "image": "oop.svg"
+  },
+  {
+    "name": "Философия (инженерное / критическое мышление)",
+    "semester": 3,
+    "image": "philosophy.svg"
+  },
+  {
+    "name": "Иностранный язык, часть 3",
+    "semester": 3,
+    "image": "language-3.svg"
+  }
+]
